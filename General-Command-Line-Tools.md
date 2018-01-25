@@ -1,6 +1,6 @@
 ## A. Current machine: 
-Listening ports: netstat -a
-Ensure logging allowed: winrm quickconfig
+* Listening ports: netstat -a
+* Ensure logging allowed: winrm quickconfig
 
 ## B. Network:
 ipconfig /all
