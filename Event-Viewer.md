@@ -6,6 +6,7 @@
 
 ## A. System: 
 Save as XML for exporting to Excel and Python. Pivot on EventID, UserID, and ns1data to get frequency of events.
+Look up the top and bottom five events just for good measure. 
 "Another security-related event that does not reside in the Security log file is event 12294, which is from the System log file. It is important to add this event to any search, because it can be used to detect attack attempts against the Administrator account which does not have a lockout threshold and is therefore a vulnerable and tempting target for any would-be attacker." (1)
 
 Pay special attention to event IDs 528-536 and 540. See table 3 at above link for explanation. 
