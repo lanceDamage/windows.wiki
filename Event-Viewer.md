@@ -23,6 +23,13 @@ Appendix A provides a list of eventIDs to exclude from analysis.
 "The Security event log file (SecEvent.evt) resides in the %systemroot%\System32\config directory"
 "EventCombMT (multi-threaded) is a component of the Windows Server 2003 Security Guide, which is available at http://go.microsoft.com/fwlink/?LinkId=14845. This tool can parse and collect events from the event logs on multiple computers." (1)
 
+Pretty cool potential for a source of "Normal" behavior for insider threat detection development:
+Check out the managementconsole.ext.
+Hit File > Add/Remove Snap-in > Select Group Policy Object > Add > Finish > Explore Policies in the tree, but
+Computer/User > Windows Settings > Security Settings > Local Policies > Audit Policy > Now, we can audit whatever we want. 
+We could audit the normal, aka "Success" and failure of access to certain file objects, etc. 
+
+
 ## D. Warning: 
 ### Basic
 Attach Task To This Custom View
