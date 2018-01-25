@@ -22,6 +22,6 @@ Appendix A provides a list of eventIDs to exclude from analysis.
 "The Security event log file (SecEvent.evt) resides in the %systemroot%\System32\config directory"
 "EventCombMT (multi-threaded) is a component of the Windows Server 2003 Security Guide, which is available at http://go.microsoft.com/fwlink/?LinkId=14845. This tool can parse and collect events from the event logs on multiple computers." (1)
 
-## D. Warning: Could I set an alert for certain items?
+## D. Warning: 
 
-## E. Application: Good for insider threat remember. 
+## E. Application: 
