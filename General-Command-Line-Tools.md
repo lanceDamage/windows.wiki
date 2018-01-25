@@ -4,6 +4,9 @@ Listening ports: netstat -a
 ## Network:
 ipconfig /all
 
+## User:
+net user [user name]
+
 
 ## Sysinternals:
 ### Setup
