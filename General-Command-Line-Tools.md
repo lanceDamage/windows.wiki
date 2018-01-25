@@ -1,18 +1,19 @@
-## Current machine: 
+## A. Current machine: 
 Listening ports: netstat -a
+Ensure logging allowed: winrm quickconfig
 
-## Network:
+## B. Network:
 ipconfig /all
 
-## User:
+## C. User:
 net user [user name]
 
 
-## Sysinternals:
-### Setup
+## D. Sysinternals:
+### 1. Setup
 Run cmd as admin. 
 Must download, place in program files, then update path variable.
-### Run
+### 2. Run
 whois: moderately helpful. 
 
 
