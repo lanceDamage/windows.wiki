@@ -23,5 +23,11 @@ Appendix A provides a list of eventIDs to exclude from analysis.
 "EventCombMT (multi-threaded) is a component of the Windows Server 2003 Security Guide, which is available at http://go.microsoft.com/fwlink/?LinkId=14845. This tool can parse and collect events from the event logs on multiple computers." (1)
 
 ## D. Warning: 
+### Basic
+Attach Task To This Custom View
+Action: 
+Display a message: Designate Event ID types. 
+Send an email: Requires SMTP server information. Designate Event ID types it is referring to. 
+I made no changes to General Security Properties, but the options here look interesting. 
 
 ## E. Application: 
