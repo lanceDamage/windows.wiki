@@ -1,0 +1,18 @@
+# Helpful logs
+
+# References: 
+## 1. https://msdn.microsoft.com/en-us/library/cc875806.aspx?f=255&MSPPError=-2147217396
+
+## A. System: 
+Save as XML for exporting to Excel and Python. Pivot on EventID, UserID, and ns1data to get frequency of events.
+"Another security-related event that does not reside in the Security log file is event 12294, which is from the System log file. It is important to add this event to any search, because it can be used to detect attack attempts against the Administrator account which does not have a lockout threshold and is therefore a vulnerable and tempting target for any would-be attacker." (1)
+ 
+## B. Failed Audit:
+
+## C. Security:
+"The Security event log file (SecEvent.evt) resides in the %systemroot%\System32\config directory"
+"EventCombMT (multi-threaded) is a component of the Windows Server 2003 Security Guide, which is available at http://go.microsoft.com/fwlink/?LinkId=14845. This tool can parse and collect events from the event logs on multiple computers." (1)
+
+## D. Warning: Could I set an alert for certain items?
+
+## E. Application: Good for insider threat remember. 
