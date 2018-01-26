@@ -33,5 +33,15 @@ This page is dedicated to recording my trials and efforts with Excel recipes for
 * Original time = A1
 * Adjusted time = A1 - 8/24
 * Universal time is 8 hours ahead of PCT
+* Use case: I want to see behavior across one day
+* Requirement: I need to peel off times as separated values so that the embedded date data is not there. Otherwise, Excel will show multiple days. The easiest way to do this is as a string. Maybe I'm converting the string to a date too soon. Maybe I need all info in data and string format so that I can work with it as I need to in each case. 
+* Approach one: delay string-to-date conversion so that I can peel out the adjusted PCT time. Ensured column K was moved from Date to General format. This did not apparently change anything. This allowed me to isolate the time from the original timestamp using =MID(date,12,8). I put that formula in cells that were already in "Time" format. Ofcourse, these were still in Universal time. 
+
+Now for the time zone adjustment...maybe in the formula itself =(MID(date,12,8)) - 8/24. This worked ok....except for cases where the adjustment to PCT caused the time to go to the previous day. 
+
+I feel a gnarly ifthen statement coming on. First, I must add a new column to isolate the Zulu time, because that will be important later. I created that column, with date and time showing, so that I could confirm that it was all in one day, then moved it over to the pacTimeSolo column. 
+
+* Results: That did not work. The data in the table looked ok, but the graph was terrible. 
+
 
 
