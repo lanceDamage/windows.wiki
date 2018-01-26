@@ -1,3 +1,6 @@
+This page is dedicated to recording my trials and efforts with Excel recipes for security data. 
+
+
 # 1. Performance
 * 1/25/2018: Ugh! I'm only using .5 mil lines and I can hardly get anything done.
 * Excel 2013, W7, i5, 8GB Ram mostly all usable. Everything is timing out.
