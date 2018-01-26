@@ -33,7 +33,7 @@ This page is dedicated to recording my trials and efforts with Excel recipes for
 * Adjusted time = A1 - 8/24
 * Universal time is 8 hours ahead of PCT
 
-## Isolating daily time to see average daily behavior
+## System Logs: Isolating daily time of events to see average daily behavior over many days
 * Use case: I want to use the Windows System Log data to see average daily behavior for all days in the log. 
 
 * Requirement: I need to peel off times as separated values so that the embedded date data is not there. Otherwise, Excel will show multiple days in the x-axis. 
