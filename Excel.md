@@ -38,7 +38,7 @@ This page is dedicated to recording my trials and efforts with Excel recipes for
 ## Isolating daily time to see average daily behavior
 * Use case: I want to see average daily behavior across multiple days
 * Requirement: I need to peel off times as separated values so that the embedded date data is not there. Otherwise, Excel will show multiple days. The easiest way to do this is as a string. Maybe I'm converting the string to a date too soon. Maybe I need all info in data and string format so that I can work with it as I need to in each case. 
-* Approach one: delay string-to-date conversion so that I can peel out the adjusted PCT time. Ensured column K was moved from Date to General format. This did not apparently change anything. This allowed me to isolate the time from the original timestamp using =MID(date,12,8). I put that formula in cells that were already in "Time" format. Ofcourse, these were still in Universal time. 
+* Approach one: Rely on changing format to work with either date or time and delay string-to-date conversion so that I can peel out the adjusted PCT time. Ensured column K was moved from Date to General format. This did not apparently change anything. This allowed me to isolate the time from the original timestamp using =MID(date,12,8). I put that formula in cells that were already in "Time" format. Ofcourse, these were still in Universal time. 
 
 * Now for the time zone adjustment...maybe in the formula itself =(MID(date,12,8)) - 8/24. This worked ok....except for cases where the adjustment to PCT caused the time to go to the previous day. 
 
@@ -64,7 +64,16 @@ This page is dedicated to recording my trials and efforts with Excel recipes for
 * Test: Positive. I returned to the main data table, changed the format to date, and multiple dates showed up instead of just one. 
 * Conclusions: I must improve my time isolation process. 
 
-* Approach 1.2: I must try another 
+* Approach 2: Try using the Split cells function to separate date from time (Subtrt). For the date column (pacDateSC) I used the =INT(timeCell) formulat. Then I had one column with the date and time, and one column with just the date, and a third column that was blank. For the third column, I simply subtracted the second column from the first: =[@pacDateTime-[@pacDateSC]. I then changed the format to 24 hour Time. A day was still embedded, but as I looked at it, the date was just one, not multiple. Let's try this in a graph. 
+
+* Results: Partial success! Followed the steps for sorting columns in a new worksheet. Now I have data from 0-24 and readings spread out. A couple problems though. All readying are between 16:00 and midnight. Second, there is a partial next day on the x-axis, but no data. For the first issue, this is too tempting not to be considered a time zone issue. the difference between 16 and 24 is 8 of course, corresponding to an 8-hour day. Could it be that just because my original timestamps say (z), they are actually set to the local time zone already due to a system setting. That would mean I've done a lot of work for nothing!
+
+* Test: What is the distribution of time for these results when I do not make a time zone adjustment?
+* Results: The first issue was a mistake on my part. I brought over the wrong data. 
+
+
+
+
 
 
 
