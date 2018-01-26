@@ -52,9 +52,11 @@ This page is dedicated to recording my trials and efforts with Excel recipes for
 
 * Results: That did not work. The data in the table looked ok, but the graph was terrible. There were all zeros in time format on the x-axis. There were 10 of those. Then, all the data was grouped around the 1st and the 9th sets of zeros.
 
-* Continue Approach One: Isolate the two columns with the data I need for this specific chart, then do the sorting on that time column, not worrying about what that re-order would have done to the entire rest of the data set. 1) Create new worksheet 2) Copy pacTimeSolo and eventID2 into new worksheet 3) Make sure to past pacTimeSolo as 'Paste Values' 4) Change the data type of pacTimeSolo to 'Time" 5)Sort pacTimeSolo from least to greatest 6) Create new chart from there. 
+* Continue Approach One: Isolate the two columns with the data I need for this specific chart, then do the sorting on that time column, not worrying about what that re-order would have done to the entire rest of the data set. 1) Create new worksheet 2) Change format of Column A to Time, 24hrs 3) Make sure to paste pacTimeSolo as 'Paste Values' 4) Copy pacTimeSolo and eventID2 into new worksheet 5) Change the data type of pacTimeSolo to 'Time" 6)Sort pacTimeSolo from least to greatest 7) Create new chart from there. 
 
 * Results: That did not work. The data sill looks as described above, except that instead of all 0s, there is now 12;00:00 AM in all 10 of the columns.  
+
+* Continue Approach One: Perhaps the AM/PM is throwing things off. I thought we were working in 24hrs but that is not the case looking at the data. This may be causing it to see multiple days. 
 
 
 
