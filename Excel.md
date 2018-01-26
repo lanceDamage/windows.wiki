@@ -3,6 +3,7 @@
 ### General Notes
 * Left-adjusted data is an indication of text/string format.
 * Excel doesn't seem to like to work with timestamps. There, separate them into date and time when possible.
+* Excel 2013, W7, I5 chip: Excel not recognizing data as time data.
 * Try wrapping the following formula is VB script to delete and add columns to make the conversion. 
 * Alternative, if PowerQuery is available, it may be able to do all that as well. 
 * These formulas parse out separate sections from a timestamp to get them recognized as time values, and then recombines them. 
