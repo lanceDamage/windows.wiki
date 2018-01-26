@@ -53,15 +53,15 @@ Approach: Try using some function to split the date/time data to separate date f
 =IF((Hours become negative),(Do a calculation that will get the hours from the previous day),(Otherwise, just get the positive hours))
 =IF((((MID(timestampString,12,8))-8/24)<0),(24-(8 - (MID(timestampString,12,8)))),((MID(timestampString,12,8))-8/24))
 
-* 4. After time zone adjustment continue to isolate time data.
-* 5. Create two new columns. The first should be named pacDateSubtrt and the second pacTimeSubtrt. 
-* 6. Now working with three columns. 
+4. After time zone adjustment continue to isolate time data.
+5. Create two new columns. The first should be named pacDateSubtrt and the second pacTimeSubtrt. 
+6. Now working with three columns. 
 * 6.1 For the new date column (pacDateSubtrt), use the following formula: =INT(dateTime2).
 * 6.2 At this point I should have one column with the date and time (dateTime2) and one column with just the date(pacDateSubstrt). I should also have a third column that is blank (pacTimeSubtrt). 
 * 6.3 To populate the third column with data, subtract the second column from the first: =[@pacDateTime-[@pacDateSC]. 
-* 7. Change the format of pacTimeSubtrt to 24 hour Time. 
-* 8. If you change the format, you will see a day is still embedded. It should be just one day though. 
-* 9. For graphing, transfer relevant data to separate worksheet using the following steps: 
+7. Change the format of pacTimeSubtrt to 24 hour Time. 
+8. If you change the format, you will see a day is still embedded. It should be just one day though. 
+9. For graphing, transfer relevant data to separate worksheet using the following steps: 
 * 9.1 Create new worksheet 
 * 9.2 Change format of Column A to Time, 24hrs 
 * 9.3 Make sure to paste pacTimeSolo as 'Paste Values' 
@@ -69,7 +69,7 @@ Approach: Try using some function to split the date/time data to separate date f
 * 9.5 Change the data type of pacTimeSolo to 'Time" 
 * 9.6 Sort pacTimeSolo from least to greatest 
 * 9.7 Create new chart from there. 
-* 10. Choose a scatter plot graph with low opacity markers so that areas with many stacked results will show up as darker. 
-* 11. Move graph to a separate worksheet.  
-* Results: Success! there should be a scatter chart illustrating average distribution of different System Log Event IDs over a day for all days in the log. 
+10. Choose a scatter plot graph with low opacity markers so that areas with many stacked results will show up as darker. 
+11. Move graph to a separate worksheet.  
+Results: Success! there should be a scatter chart illustrating average distribution of different System Log Event IDs over a day for all days in the log. 
 
