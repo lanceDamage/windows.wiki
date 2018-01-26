@@ -27,3 +27,8 @@ This page is dedicated to recording my trials and efforts with Excel recipes for
 * Also useful: https://www.pryor.com/blog/create-a-chart-with-date-or-time-data/
 * After columns are created, experiment with line and scatter data for time-based data. Scatter worked well for my Event Viewer data. 
 
+###Math and Date/Time
+* Original time = A1
+* Adjusted time = A1 + 12/24
+
+
