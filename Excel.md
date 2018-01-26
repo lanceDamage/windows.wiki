@@ -10,6 +10,7 @@ This page is dedicated to recording my trials and efforts with Excel recipes for
 ## Working with Date and Time
 ### General Notes
 * Left-adjusted data is an indication of text/string format.
+* Don't try to change this directly, but create a new column using the formula below. 
 * Excel doesn't seem to like to work with timestamps. Therefore, separate them into date and time when possible.
 * Excel 2013, W7, I5 chip: Excel not recognizing data as time data, UNLESS I arrange the table so that the time data comes first. 
 * Try wrapping the following formula is VB script to delete and add columns to make the conversion. 
