@@ -58,5 +58,13 @@ This page is dedicated to recording my trials and efforts with Excel recipes for
 
 * Continue Approach One: Perhaps the AM/PM is throwing things off. I thought we were working in 24hrs but that is not the case looking at the data. This may be causing it to see multiple days. 
 
+* Results: Changing to 24hr time did not help.
+
+* Conclusions: There must still be some date data stored in my "Isolated" time data. 
+* Test: Positive. I returned to the main data table, changed the format to date, and multiple dates showed up instead of just one. 
+* Conclusions: I must improve my time isolation process. 
+
+* Approach 1.2: I must try another 
+
 
 
