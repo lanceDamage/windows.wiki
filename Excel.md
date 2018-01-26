@@ -28,6 +28,8 @@ This page is dedicated to recording my trials and efforts with Excel recipes for
 * After columns are created, experiment with line and scatter data for time-based data. Scatter worked well for my Event Viewer data. 
 
 ### Math and Date/Time
+* Time conversion issues: The problem is that I need to make a time zone offset but I can't really make that adjustment in Excel on the original timestamp because that data is currently in string format. 
+* Here are the steps: 1) Create new dateTime column using '=LEFT(K2,10) + MID(K2,12,8)' on a universal time stamp 2) create a new column called pacDateTime and populate it using '=[@dateTime]-8/24' 3) use formulas above to separate out the timestamp and use that when it makes sense. 
 * Original time = A1
 * Adjusted time = A1 - 8/24
 * Universal time is 8 hours ahead of PCT
