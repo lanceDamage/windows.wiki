@@ -41,7 +41,13 @@ Now for the time zone adjustment...maybe in the formula itself =(MID(date,12,8))
 
 I feel a gnarly ifthen statement coming on. First, I must add a new column to isolate the Zulu time, because that will be important later. I created that column, with date and time showing, so that I could confirm that it was all in one day, then moved it over to the pacTimeSolo column. 
 
-* Results: That did not work. The data in the table looked ok, but the graph was terrible. 
+=IF((Test),(TRUE),(FALSE))
+
+=IF((Hours become negative),(Do a calculation that will get the hours from the previous day),(Otherwise, just get the positive hours))
+
+=IF((((MID(timestampString,12,8))-8/24)<0),(24-(8 - (MID(timestampString,12,8)))),((MID(timestampString,12,8))-8/24))
+
+* Results: That did not work. The data in the table looked ok, but the graph was terrible. There were all zeros in time format on the x-axis. There were 10 of those. Then, all the data was grouped around the 1st and the 9th sets of zeros. 
 
 
 
