@@ -36,7 +36,7 @@ This page is dedicated to recording my trials and efforts with Excel recipes for
 * Universal time is 8 hours ahead of PCT
 
 ## Isolating daily time to see average daily behavior
-* Use case: I want to see behavior across one day
+* Use case: I want to see average daily behavior across multiple days
 * Requirement: I need to peel off times as separated values so that the embedded date data is not there. Otherwise, Excel will show multiple days. The easiest way to do this is as a string. Maybe I'm converting the string to a date too soon. Maybe I need all info in data and string format so that I can work with it as I need to in each case. 
 * Approach one: delay string-to-date conversion so that I can peel out the adjusted PCT time. Ensured column K was moved from Date to General format. This did not apparently change anything. This allowed me to isolate the time from the original timestamp using =MID(date,12,8). I put that formula in cells that were already in "Time" format. Ofcourse, these were still in Universal time. 
 
