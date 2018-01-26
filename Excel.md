@@ -71,5 +71,5 @@ Approach: Try using some function to split the date/time data to separate date f
 * 9.7 Create new chart from there. 
 10. Choose a scatter plot graph with low opacity markers so that areas with many stacked results will show up as darker. 
 11. Move graph to a separate worksheet.  
-Results: Success! there should be a scatter chart illustrating average distribution of different System Log Event IDs over a day for all days in the log. 
+
 
