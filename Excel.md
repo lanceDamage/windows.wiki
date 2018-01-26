@@ -70,6 +70,7 @@ This page is dedicated to recording my trials and efforts with Excel recipes for
 
 * Test: What is the distribution of time for these results when I do not make a time zone adjustment?
 * Results: The first issue was a mistake on my part. I brought over the wrong data. 
+* Further Results: Success! I wish I could share, but we are talking about work data. Imagine a nice little scatter plot illustrating the average pattern of system log events over a day. 
 
 
 
