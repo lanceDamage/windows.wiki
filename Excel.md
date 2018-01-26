@@ -1,9 +1,12 @@
 # Data Transformation
 ## Working with Date and Time
 * Left adjusted data is an indication of text/string format
+* Excel doesn't seem to like to work with timestamps. There, separate them into date and time when possible
 * Try wrapping the following formula is VB script to delete and add columns to make the conversion. 
 * Alternative, if PowerQuery is available, it may be able to do all that as well. 
 
+=DATEVALUE(LEFT(B5,10)) ##Extract date
+=TIMEVALUE(MID(B5,12,8)) ##Extract time
 =LEFT(date,10) + MID(date,12,8) ##"date" is your string cell
 
 * This formula parses out separate sections from a timestamp to get them recognized as time values, and then recombines them. 
