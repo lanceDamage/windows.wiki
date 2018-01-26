@@ -46,9 +46,9 @@ Approach: Try using some function to split the date/time data to separate date f
 1. Create a new column called dateTime2 that will just retrieve data and time from the timestamp date: =LEFT(K2,10) + MID(K2,12,8)
 2. Alter dateTime2 so that it reflects the current time zone. 
 3. Time zone adjustment: =(MID(date,12,8)) - 8/24.
-3.1 DEEP DIVE ONLY. Time zone deep dive only if errors: If I run into an issue where negative numbers are being created when times get pushed back to a previous day, think about the following approach to time zones using an IF statement. 
-3.1.1 First, I must add a new column to isolate the Zulu time, because that will be important later. I created that column, with date and time showing, so that I could confirm that it was all in one day, then moved it over to the pacTimeSolo column. 
-3.1.2 IF statement development
+* 3.1 DEEP DIVE ONLY. Time zone deep dive only if errors: If I run into an issue where negative numbers are being created when times get pushed back to a previous day, think about the following approach to time zones using an IF statement. 
+* 3.1.1 First, I must add a new column to isolate the Zulu time, because that will be important later. I created that column, with date and time showing, so that I could confirm that it was all in one day, then moved it over to the pacTimeSolo column. 
+* 3.1.2 IF statement development
 =IF((Test),(TRUE),(FALSE))
 =IF((Hours become negative),(Do a calculation that will get the hours from the previous day),(Otherwise, just get the positive hours))
 =IF((((MID(timestampString,12,8))-8/24)<0),(24-(8 - (MID(timestampString,12,8)))),((MID(timestampString,12,8))-8/24))
