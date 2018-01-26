@@ -10,7 +10,7 @@ These formulas parse out separate sections from a timestamp to get them recogniz
 2. =TIMEVALUE(MID(B5,12,8)) ##Extract time
 3. =LEFT(date,10) + MID(date,12,8) ##"date" is your string cell
 
-### * It is hard to understand why this is not possible more directly, but meh. 
-### * The following site explains the procedure and provides a method if you want to parse only parts of string. 
-### * https://exceljet.net/formula/convert-date-string-to-date-time 
+* It is hard to understand why this is not possible more directly, but meh. 
+* The following site explains the procedure and provides a method if you want to parse only parts of string. 
+* https://exceljet.net/formula/convert-date-string-to-date-time 
 
