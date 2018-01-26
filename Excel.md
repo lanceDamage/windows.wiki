@@ -38,6 +38,8 @@ This page is dedicated to recording my trials and efforts with Excel recipes for
 
 * Requirement: I need to peel off times as separated values so that the embedded date data is not there. Otherwise, Excel will show multiple days in the x-axis. 
 
+* Input: Event Viewer System log data exported in xml format and imported into an Excel 2013 workbook. 
+
 Approach: Try using some function to split the date/time data to separate date from time (columns will be named with Subtrt sufix). 
 * Resource chosen:https://www.extendoffice.com/documents/excel/2758-excel-split-date-and-time.html
 * Steps
