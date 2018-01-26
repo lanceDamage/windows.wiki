@@ -28,18 +28,21 @@ This page is dedicated to recording my trials and efforts with Excel recipes for
 * After columns are created, experiment with line and scatter data for time-based data. Scatter worked well for my Event Viewer data. 
 
 ### Math and Date/Time
+## Time zone adjustment
 * Time conversion issues: The problem is that I need to make a time zone offset but I can't really make that adjustment in Excel on the original timestamp because that data is currently in string format. 
 * Here are the steps: 1) Create new dateTime column using '=LEFT(K2,10) + MID(K2,12,8)' on a universal time stamp 2) create a new column called pacDateTime and populate it using '=[@dateTime]-8/24' 3) don't use formulas above to separate out the timestamp because they won't work. Simply copy the pacDateTime cell, but adjust the format so that it is only showing the date. Same for the time. 
 * Original time = A1
 * Adjusted time = A1 - 8/24
 * Universal time is 8 hours ahead of PCT
+
+##Isolating daily time to see average daily behavior
 * Use case: I want to see behavior across one day
 * Requirement: I need to peel off times as separated values so that the embedded date data is not there. Otherwise, Excel will show multiple days. The easiest way to do this is as a string. Maybe I'm converting the string to a date too soon. Maybe I need all info in data and string format so that I can work with it as I need to in each case. 
 * Approach one: delay string-to-date conversion so that I can peel out the adjusted PCT time. Ensured column K was moved from Date to General format. This did not apparently change anything. This allowed me to isolate the time from the original timestamp using =MID(date,12,8). I put that formula in cells that were already in "Time" format. Ofcourse, these were still in Universal time. 
 
-Now for the time zone adjustment...maybe in the formula itself =(MID(date,12,8)) - 8/24. This worked ok....except for cases where the adjustment to PCT caused the time to go to the previous day. 
+* Now for the time zone adjustment...maybe in the formula itself =(MID(date,12,8)) - 8/24. This worked ok....except for cases where the adjustment to PCT caused the time to go to the previous day. 
 
-I feel a gnarly ifthen statement coming on. First, I must add a new column to isolate the Zulu time, because that will be important later. I created that column, with date and time showing, so that I could confirm that it was all in one day, then moved it over to the pacTimeSolo column. 
+* I feel a gnarly ifthen statement coming on. First, I must add a new column to isolate the Zulu time, because that will be important later. I created that column, with date and time showing, so that I could confirm that it was all in one day, then moved it over to the pacTimeSolo column. 
 
 =IF((Test),(TRUE),(FALSE))
 
