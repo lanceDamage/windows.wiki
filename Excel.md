@@ -23,4 +23,5 @@ This page is dedicated to recording my trials and efforts with Excel recipes for
 * It is hard to understand why this is not possible more directly, but meh. 
 * The following site explains the procedure and provides a method if you want to parse only parts of string. 
 * https://exceljet.net/formula/convert-date-string-to-date-time 
+* After columns are created, experiment with line and scatter data for time-based data. Scatter worked well for my Event Viewer data. 
 
