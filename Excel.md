@@ -72,4 +72,25 @@ Approach: Try using some function to split the date/time data to separate date f
 10. Choose a scatter plot graph with low opacity markers so that areas with many stacked results will show up as darker. 
 11. Move graph to a separate worksheet.  
 
+# 3. Data Search
 
+The analytic question: Which CVEs on a list of CVEs found in a scan have a known exploit?
+The goals: 
+Get NVD exploit data off a table on the NVD website (file1). 
+Tidy up the data in file1 in an Excel workbook. 
+Use Excel to perform a lookup operation, with lookup values in a file2. 
+The lookup values are CVEs. 
+If a match is found in both file1 and file2, then find other data in file1 associated with that match. 
+The other data that file1 contains is an exploitDB reference number, which would indicate an exploit exists. 
+
+Naturally, this seems like a vlookup problem, but because of the shape of the data, there is a caveat. 
+The data table is organized so that there is a one-to many relationships between exploitDB reference number and associated CVEs. This means the CVE's associated with a single exploitDB reference number (the index) are in multiple columns (multiple fields, data features, whatever). 
+
+The problem is that vlookup will only look for values in a single column. I need to take a value from file2, the CVEs I found in my system, and lookup to see if I can find a match for it across multiple columns in file2, the data from the NVD table. 
+
+I considered two solutions: 1) find a way to script turning all the columns into one, or use some function other than vlookup to do the lookup. I went with exploring other options besides vlookup. 
+
+Here is the alternate to vlookup I found. 
+ 
+Keep all CVEs in multiple columns but one array, and then 'count' if the CVE is found in the array. 
+For example, =COUNTIF(expDB!A1:AA9493,'Scan Summary'!B2)>0
