@@ -72,7 +72,7 @@ Approach: Try using some function to split the date/time data to separate date f
 10. Choose a scatter plot graph with low opacity markers so that areas with many stacked results will show up as darker. 
 11. Move graph to a separate worksheet.  
 
-# 3. Data Search
+# 3. CVE Search in a NVD Reference Map Table
 
 The analytic question: Which CVEs on a list of CVEs found in a scan have a known exploit?
 The goals: 
