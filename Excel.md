@@ -76,7 +76,7 @@ Approach: Try using some function to split the date/time data to separate date f
 
 **The analytic question:** Which CVEs on a list of CVEs found in a scan have a known exploit?
 
-This data can be acquired using native Excel import tools. For an example using python, see: https://github.com/lanceDamage/pythonRecipes/blob/master/nvdRefMapRead.py 
+This data can be acquired using native Excel import tools. For an alternate example using python, see: [here](https://github.com/lanceDamage/pythonRecipes/blob/master/nvdRefMapRead.py) 
 
 ## The goals: 
 Get NVD exploit data off a table on the NVD website (file1). 
