@@ -74,8 +74,11 @@ Approach: Try using some function to split the date/time data to separate date f
 
 # 3. CVE Search in a NVD Reference Map Table
 
-The analytic question: Which CVEs on a list of CVEs found in a scan have a known exploit?
-The goals: 
+**The analytic question:** Which CVEs on a list of CVEs found in a scan have a known exploit?
+
+This data can be acquired using native Excel import tools. For an example using python, see: https://github.com/lanceDamage/pythonRecipes/blob/master/nvdRefMapRead.py 
+
+## The goals: 
 Get NVD exploit data off a table on the NVD website (file1). 
 Tidy up the data in file1 in an Excel workbook. 
 Use Excel to perform a lookup operation, with lookup values in a file2. 
@@ -93,4 +96,4 @@ I considered two solutions: 1) find a way to script turning all the columns into
 Here is the alternate to vlookup I found. 
  
 Keep all CVEs in multiple columns but one array, and then 'count' if the CVE is found in the array. 
-For example, =COUNTIF(expDB!A1:AA9493,'Scan Summary'!B2)>0
+For example, **=COUNTIF(expDB!A1:AA9493,'Scan Summary'!B2)>0**
