@@ -3,9 +3,9 @@
 * Ensure logging allowed: winrm quickconfig
 
 ## B. Network:
-ipconfig /all
-tracert ''Good for IP to fully qualified DNS Name
-nslookup [fully qualified DNS name] ''Good for going from fully qualified DNS name to IP addresses
+* ipconfig /all
+* tracert ''Good for IP to fully qualified DNS Name
+* nslookup [fully qualified DNS name] ''Good for going from fully qualified DNS name to IP addresses
 
 ## C. User:
 net user [user name]
