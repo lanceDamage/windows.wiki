@@ -98,7 +98,7 @@ Here is the alternate to vlookup I found.
 Keep all CVEs in multiple columns but one array, and then 'count' if the CVE is found in the array. 
 For example, **=COUNTIF(expDB!A1:AA9493,'Scan Summary'!B2)>0**
 
-# CVSS to Severity Category Converter
+# 4. CVSS to Severity Category Converter
 
 ** The analytic question: For a given list of CVSS scores, what are the corresponding severity categories?
 
