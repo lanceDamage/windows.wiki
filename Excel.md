@@ -106,11 +106,24 @@ This should be a simple IFS function in Excel, but I want to document it so I do
 
 Here we are. This combines the IF and AND functions. 
 
+C2 contains CVSSv2 severity scores. 
+
 =IF(AND(C2>0,C2<4),"Low",(IF(AND(C2>=4,C2<7),"Medium",(IF(AND(C2>=7,C2<=10),"High","null")))))
 
 Further, it may be helpful to change the categories back into numeric values in order to apply an adjustment algorithm. Here is a formula that converts CVSSv2 categories into numeric categories:
 
+D2 in this case refers to the data feature column with the string severity adjustments. 
+
 =IF(D2="High",3,(IF(D2="Medium",2,(IF(D2="Low",1,"null")))))
+
+Then, if you want to reduce this numeric encoding based on string conditions:
+
+=IF(ISNUMBER(FIND("170.",[column with ip address])),E2-1,E2-2)
+
+Add this if you want null in there in the case when no CVSS was provided:
+
+=IF(E2="null","null",(IF(ISNUMBER(FIND("170.",AK2)),E2-1,E2-2)))
+
 
 
 
