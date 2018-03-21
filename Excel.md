@@ -120,9 +120,9 @@ Then, if you want to reduce this numeric encoding based on string conditions:
 
 =IF(ISNUMBER(FIND("170.",[column with ip address])),E2-1,E2-2)
 
-Add this if you want null in there in the case when no CVSS was provided:
+Add this if you want null in there in the case when no CVSS was provided, and also to not allow scores less than 0:
 
-=IF(E2="null","null",(IF(ISNUMBER(FIND("170.",AK2)),E2-1,E2-2)))
+=IF((IF(E3="null","null",(IF(ISNUMBER(FIND("170.",AK3)),E3-1,E3-2))))<0,1,(IF(E3="null","null",(IF(ISNUMBER(FIND("170.",AK3)),E3-1,E3-2)))))
 
 
 
