@@ -97,3 +97,14 @@ Here is the alternate to vlookup I found.
  
 Keep all CVEs in multiple columns but one array, and then 'count' if the CVE is found in the array. 
 For example, **=COUNTIF(expDB!A1:AA9493,'Scan Summary'!B2)>0**
+
+# CVSS to Severity Category Converter
+
+** The analytic question: For a given list of CVSS scores, what are the corresponding severity categories?
+
+This should be a simple IFS function in Excel, but I want to document it so I don't reinvent the wheel every time. I will be using CVSSv2 because it is the type of score found in my dataset. 
+
+Here we are. This combines the IF and AND functions. 
+
+=IF(AND(C2>0,C2<4),"Low",(IF(AND(C2>=4,C2<7),"Medium",(IF(AND(C2>=7,C2<=10),"High","Error")))))
+
