@@ -106,11 +106,11 @@ This should be a simple IFS function in Excel, but I want to document it so I do
 
 Here we are. This combines the IF and AND functions. 
 
-=IF(AND(C2>0,C2<4),"Low",(IF(AND(C2>=4,C2<7),"Medium",(IF(AND(C2>=7,C2<=10),"High","Error")))))
+=IF(AND(C2>0,C2<4),"Low",(IF(AND(C2>=4,C2<7),"Medium",(IF(AND(C2>=7,C2<=10),"High","null")))))
 
 Further, it may be helpful to change the categories back into numeric values in order to apply an adjustment algorithm. Here is a formula that converts CVSSv2 categories into numeric categories:
 
-=IF(D2="High",3,(IF(D2="Medium",2,(IF(D2="Low",1,0)))))
+=IF(D2="High",3,(IF(D2="Medium",2,(IF(D2="Low",1,"null")))))
 
 
 
